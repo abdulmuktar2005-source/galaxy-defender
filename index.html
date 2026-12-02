@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/png" href="%BASE_URL%assets/playerLife1_blue.png"><title>Galaxy Defender</title></head>
+<body><main><header><strong>GALAXY <em>DEFENDER</em></strong><div><button id="pause" disabled>Pause</button> <button id="mute" aria-pressed="false">Sound on</button></div></header>
+<section id="stage" aria-label="Playfield"><div id="game"></div>
+<div id="hud" hidden>
+<div><small>Score</small><output id="score"></output></div>
+<div><small>Wave</small><output id="wave"></output></div>
+<div><small>Hull <output id="hp"></output>%</small><progress id="health" max="100" aria-label="Hull integrity"></progress></div>
+<div><small>Lives</small><output id="lives"></output></div>
+<div><small>Systems</small><output id="equipment"></output></div></div>
+<div id="boss" hidden><small>Dreadnought</small><progress max="100" aria-label="Dreadnought health"></progress></div>
+<div id="overlay"><div><p id="eyebrow">Deep space patrol</p><h1 id="title">Galaxy<br><em>Defender</em></h1><p id="description">Intercept five waves and take down the Dreadnought.</p><button id="primary" disabled>Loading assets…</button></div></div>
+</section><footer><span><kbd>WASD</kbd> / <kbd>↑ ↓ ← →</kbd> Move</span><span><kbd>Space</kbd> / <kbd>LMB</kbd> Fire</span><span><kbd>Esc</kbd> Pause</span><span><kbd>M</kbd> Mute</span></footer></main><script type="module" src="/src/main.js"></script></body></html>
